@@ -1,3 +1,3 @@
 Welcome to the pupuland wiki!
 
-TAVU
+TAVU tavu
